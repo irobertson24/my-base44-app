@@ -1,0 +1,9 @@
+{
+  "appId": "com.base6b26e95df5d98d5552043dae.app",
+  "appName": "My App",
+  "webDir": "www",
+  "server": {
+    "url": "https://plow-budget-path.base44.app",
+    "cleartext": true
+  }
+}
